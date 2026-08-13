@@ -23,4 +23,4 @@ const angela = {
 
 ## Serious stuff™
 
-[💼 LinkedIn](https://www.linkedin.com/in/%C3%A1ngela-curzi-572372ba/) · [📄 CV in Spanish](https://portfolio-anvolkova10.vercel.app/cvs/cv-es-angela-curzi.pdf) · [📄 CV in English](https://portfolio-anvolkova10.vercel.app/cvs/cv-en-angela-curzi.pdf)
+[💼 LinkedIn](https://www.linkedin.com/in/%C3%A1ngela-curzi-572372ba/) · [📄 CV in English](https://portfolio-anvolkova10.vercel.app/cvs/cv-en-angela-curzi.pdf) · [📄 CV in Spanish](https://portfolio-anvolkova10.vercel.app/cvs/cv-es-angela-curzi.pdf)
