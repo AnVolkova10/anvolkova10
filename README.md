@@ -7,7 +7,7 @@ Frontend developer, filmmaker, football player, and employee of my cat.
 I build websites, 3D/AR stuff, and prototypes that usually start with _“hey, what if we...”_ and end with 37 tabs open. 💻🔥
 
 ```ts
-const angela = {
+const volkova = {
   code: ['React', 'TypeScript', 'Three.js', 'weird stuff'],
   sideQuests: ['making films', 'playing football', 'being a DM', 'reading'],
   manager: 'Ravenna 🐈',
