@@ -19,7 +19,7 @@ const volkova = {
 - 🧪 I prototype ideas so "is it possible?" stops being a guess.
 - 🤖 I wrote code by hand for years. Now I direct AI agents, and I know what to ask for.
 - ⚽ I play right wing and holding midfield, and built an app to make fair teams, so nobody can blame me.
-- 🥚 There's an easter egg in almost everything I build. Good luck.
+- [🥚](https://portfolio-anvolkova10.vercel.app/ "You found one. Ravenna is hiding the rest.") There's an easter egg in almost everything I build. Good luck.
 - 📚 Knowledge sets us free... and also leaves me with way too many hobbies.
 
 ## Serious stuff™
