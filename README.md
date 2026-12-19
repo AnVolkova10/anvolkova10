@@ -11,17 +11,15 @@ const volkova = {
   code: ['React', 'TypeScript', 'Node.js', 'Three.js', 'weird stuff'],
   sideQuests: ['making films', 'playing football', 'collecting board games', 'reading'],
   manager: 'Ravenna 🐈',
-  currentStatus: 'it works on my machine ✅',
+  currentStatus: 'looking for my next main quest 🗺️',
 };
 ```
 
-- 🧠 I have fun solving problems that probably shouldn't exist.
-- 🧪 I prototype ideas before anyone is sure they can be built. Some of them even work.
-- 🤖 I wrote code by hand for years. Now I direct AI agents, and I still read every line.
-- 🎬 I have a degree in Audiovisual Arts.
-- ⚽ I play right wing and build apps to organize matches because apparently a spreadsheet wasn't enough.
-- 🥚 I hide easter eggs in what I build. No, I won't tell you where.
-- 🐛 If you found a bug, please consider it a narrative choice.
+- 🧠 I have fun solving problems. Mine, yours, anyone's.
+- 🧪 I prototype ideas so "is it possible?" stops being a guess.
+- 🤖 I wrote code by hand for years. Now I direct AI agents, and I know what to ask for.
+- ⚽ I play right wing and holding midfield, and built an app to make fair teams, so nobody can blame me.
+- 🥚 There's an easter egg in almost everything I build. Good luck.
 - 📚 Knowledge sets us free... and also leaves me with way too many hobbies.
 
 ## Serious stuff™
